@@ -4,7 +4,7 @@
 
 I work at the intersection of nanofabrication, photonics, and AI, from electron-beam lithography and etch processes to photonic integrated circuits, quantum imaging, and data-driven solutions.
 
-🌐 **Portfolio site:** [ripon4t.github.io/Main](https://ripon4t.github.io/Main/)
+🌐 **Website:** [ripondey.ca](https://ripondey.ca/) · **Data/AI portfolio:** [ripon4t.github.io/Main](https://ripon4t.github.io/Main/)
 
 ---
 
@@ -86,7 +86,7 @@ Fine art, photography, badminton, travel, and community organizing in the Greate
 
 - 🔗 [LinkedIn](https://www.linkedin.com/in/ripon-kumar-dey-phd-6b0960b/)
 - 📧 ripon4t@gmail.com
-- 🌐 [ripon4t.github.io/Main](https://ripon4t.github.io/Main/) · [deepera.ai](https://deepera.ai)
+- 🌐 [ripondey.ca](https://ripondey.ca/) · [ripon4t.github.io/Main](https://ripon4t.github.io/Main/) · [deepera.ai](https://deepera.ai)
 
 ---
 
