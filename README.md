@@ -36,6 +36,12 @@ I work at the intersection of nanofabrication, photonics, and AI, from electron-
 | [**Transceiver**](https://github.com/ripon4t/Transceiver) | 10 Gb/s NRZ optical link in Lumerical INTERCONNECT (laser, PRBS, Mach-Zehnder modulator, attenuator, PIN photodetector), with eye diagrams, Q factor, and estimated BER versus channel loss. |
 | [**MZM**](https://github.com/ripon4t/MZM) | Forward-biased PIN Mach-Zehnder modulator study with Lumerical CHARGE and MODE: phase shift, loss, and modulation depth per volt, including the effect of self-heating. |
 
+### 🏭 Nanofabrication / Process Control
+
+| Project | Description |
+|---|---|
+| [**SPC-Blazed-Grating-Etch**](https://github.com/ripon4t/SPC-Blazed-Grating-Etch) | Statistical process control of etched silicon blazed-grating metrology in Python: I-MR and X-bar/R control charts, Western Electric rules, Cp/Cpk capability, and lot/site/tool comparisons for etch depth, period, blaze angle, and duty cycle. Includes SEM images, a script, and an executed notebook. |
+
 ### 🤖 AI
 
 | Project | Description |
