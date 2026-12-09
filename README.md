@@ -59,20 +59,32 @@ Outside the lab, I am the founder of the **[Shoily Foundation](http://shoilyfoun
 
 ## 🎓 Education
 
-- **PhD**, Electrical and Computer Engineering (Waterloo Institute for Nanotechnology), **University of Waterloo**, Canada. Thesis: [*Nanofabrication and its Application in Atomic Force Microscopy (AFM)*](https://uwspace.uwaterloo.ca/handle/10012/9670)
-- **MSc**, Surface Science Physics, **Western University**, Canada
-- **BSc**, Physics, **Shahjalal University of Science and Technology**, Bangladesh
+- **PhD**, Nanotechnology Engineering Program, Dept. of ECE (Waterloo Institute for Nanotechnology), **University of Waterloo**, Canada. Thesis: [*Nanofabrication and its Application in Atomic Force Microscopy (AFM)*](https://uwspace.uwaterloo.ca/handle/10012/9670)
+  - Co-invented a novel fabrication process for an AFM-probe nano-device, now patent-protected in the US, Canada, and China
+  - Prototyped nano-Schottky junctions for future nano-electronic devices and developed a process for nanostructures on non-flat, irregular surfaces
+  - Showed the effect of molecular weight and its distribution on the e-beam exposure properties of polystyrene resist
+  - Visiting scholar at Nanjing University (collaboration with Imprint Nano Ltd), China
+- **MSc**, Physics, Dept. of Physics and Astronomy, **Western University**, London, ON, Canada. Research: surface science, thin-film technology, and nanomaterial synthesis and characterization. Designed a surface-modification technique for well-ordered polymeric films using a hyperthermal hydrogen reactor; the project was featured in an annual publication by Western's Nanofab facility
+- **BSc**, Physics, **Shahjalal University of Science and Technology**, Bangladesh. Research: opto-electronics (carbazole-based conjugated polymers) and planetary physics (radiation pressure on dust particles)
+
+### 🧑‍🏫 Teaching & Mentoring
+
+- Teaching Assistant, University of Waterloo: *Microfabrication and Thin-film Technology* (2013); *Physics in Electrical Engineering 2* (2012)
+- Teaching Assistant, Western University: *Physics for Life Science* (2010); *Medical Physics* (2010); *Conceptual Physics* (2009)
+- Lab Instructor, Western University: *General Physics Laboratory* (2008 – 2010, 4 terms)
+- Trained colleagues and students in nanofabrication and microfabrication techniques (photolithography, ICP-RIE, thin-film deposition)
 
 ## 🧰 Skills & Expertise
 
 | Area | Tools & Topics |
 |---|---|
-| **Nanofabrication** | Electron beam lithography (EBL), nanoimprint lithography (NIL), focused ion beam (FIB), thin-film deposition, ICP-RIE / pseudo-Bosch silicon etching, KOH etching, oxidation sharpening, resist development, cleanroom and lab management |
+| **Nanofabrication** | Electron beam lithography (JEOL 6300FS, Raith, NPGS), nanoimprint lithography (NIL), block co-polymer lithography, photolithography and mask-less aligner, reactive ion etching (ICP-RIE / pseudo-Bosch), ion milling, wet etching (KOH), e-beam and thermal evaporation, sputtering, ALD, spin-coating, Langmuir-Blodgett deposition, diffusion/implantation, furnaces, oxidation sharpening, cleanroom and lab management |
 | **Devices & Applications** | Metalenses, diffractive and plasmonic nanostructures, AR gratings and waveguides, AFM probes, nanosensors and biosensors, MEMS/NEMS, electrophoretic and reflective displays |
 | **Photonics / PIC** | Silicon photonics, waveguides, ring modulators, Mach-Zehnder modulators, SWIR single-photon detection |
-| **Simulation** | Ansys Lumerical (FDTD, varFDTD/MODE, CHARGE, INTERCONNECT) via Python `lumapi` |
-| **Metrology & Process Control** | SEM, AFM, SPC (I-MR, X-bar/R, Cp/Cpk), data analysis in Python |
-| **Data & AI** | Python, SQL, Power BI, Tableau, SAS, Snowflake, Google BigQuery, deep learning, AI agents |
+| **Simulation** | Ansys Lumerical (FDTD, varFDTD/MODE, CHARGE, INTERCONNECT) via Python `lumapi`, Ansys Zemax, COMSOL, SolidWorks, Discrete Dipole Approximation (DDA), SRIM, CASINO |
+| **Layout & Design** | Beamer, KLayout, Raith GDS design tool, DesignCAD, AutoCAD, NPGS |
+| **Metrology & Characterization** | SEM, AFM, helium ion microscopy (HIM), FIB, XPS, contact angle goniometry, surface energy estimation, conductive SPM I-V measurement, SPC (I-MR, X-bar/R, Cp/Cpk) |
+| **Programming & AI** | Python, C/C++, Java, Visual Basic, JavaScript, HTML/CSS, PHP, MySQL, WordPress customization, SQL, Power BI, Tableau, SAS, Snowflake, Google BigQuery, deep learning, AI agents |
 | **Cloud** | AWS, Microsoft Azure, Google Cloud |
 
 ---
@@ -146,15 +158,19 @@ Outside the lab, I am the founder of the **[Shoily Foundation](http://shoilyfoun
 | 1 | *Method of fabricating nano-scale structures and nano-scale structures fabricated using the method*. US 9,522,821 B2 (2016); also WO 2014/169383 A1 and CA 2938783 A1 | R. K. Dey, B. Cui | [US](https://patents.google.com/patent/US9522821B2) · [WO](https://patents.google.com/patent/WO2014169383A1) · [CA](https://patents.google.com/patent/CA2938783A1) |
 | 2 | *Silicon column array on silicon substrate*. CN 204138341 U (2014) | R. K. Dey, B. Cui | [CN](https://patents.google.com/patent/CN204138341U) |
 | 3 | *The manufacture method of nanoscale structures and the nanoscale structures manufactured using this method*. CN 105189821 B (2014) | R. K. Dey, B. Cui | [CN](https://patents.google.com/patent/CN105189821B) |
-| 4 | *Electrophoretic display assemblies and devices and methods of manufacture thereof*. WO 2020/174437 A1 (2020) | M. T. Lavrisa, R. P. Marchewka, B. Cui, R. K. Dey | [WO](https://patents.google.com/patent/WO2020174437A1) |
-| 5 | *Methods of manufacture of electrophoretic display assemblies and devices*. US patent (in preparation) | M. T. Lavrisa, R. P. Marchewka, B. Cui, R. K. Dey | n/a |
-| 6 | *Metalenses manufacturing method and stamp for the same*. US provisional 63/489,144 (filed 2023) | R. K. Dey, Graham, M. Khosnegar | n/a |
-| 7 | *Fabrication of microscale structures*. US provisional 63/396,564 (2021) | R. K. Dey, M. Khosnegar | n/a |
-| 8 | *Imprint metalens manufacturing method*. US patent (in preparation) | R. K. Dey, M. Khosnegar | n/a |
+| 4 | *Manufacturing methods and the use of nanoscale structures AFM tip array manufactured by the method*. CN 201420171106 (2015) | R. K. Dey, B. Cui | n/a |
+| 5 | *Electrophoretic display assemblies and devices and methods of manufacture thereof*. WO 2020/174437 A1 (2020) | M. T. Lavrisa, R. P. Marchewka, B. Cui, R. K. Dey | [WO](https://patents.google.com/patent/WO2020174437A1) |
+| 6 | *Methods of manufacture of electrophoretic display assemblies and devices*. US patent (in preparation) | M. T. Lavrisa, R. P. Marchewka, B. Cui, R. K. Dey | n/a |
+| 7 | *Metalens manufacturing method and stamp for the same*. US provisional 63/489,144 (filed Mar 2023) | R. K. Dey, Graham, M. Khosnegar | n/a |
+| 8 | *Fabrication of microscale structures*. US provisional 63/396,564 (2021), published as US 2024/0241450 A1 | R. K. Dey, M. Khosnegar | [US](https://patents.google.com/patent/US20240241450A1) |
+| 9 | *Fabrication of microscale structures*. US 12,498,643 B1 (Dec 2025) | R. K. Dey, M. Khosnegar | [US](https://patents.google.com/patent/US12498643B1) |
+| 10 | *Metalens manufacturing method and imprint for the same*. US patent (ready to file) | R. K. Dey, M. Khosnegar | n/a |
 
 ## 📄 Publications
 
 Full, always-current list: [ripondey.ca/publications](https://ripondey.ca/?page_id=830)
+
+**Profiles:** [Academia.edu](https://independent.academia.edu/DeyRipon) · [IEEE Xplore author page](https://ieeexplore.ieee.org/author/37085551832)
 
 ### Selected Refereed Journal Articles
 
@@ -285,6 +301,7 @@ More awards, including art awards from Bangladesh National Museum, Bangladesh Sh
 
 ## 🤝 Professional Services & Volunteering
 
+- **Vice-President**, [Greater Vancouver Bangladesh Cultural Association (GVBCA)](https://gvbca.ca), serving the Bangladeshi community in Greater Vancouver through cultural events, community programs, and newcomer support (current)
 - **Executive Director**, [Shoily Foundation Canada](http://shoilyfoundation.org/), a nonprofit for science education innovation and accessibility
 - **Founder**, [Shoily School](https://shoilyschool.com/), an AI- and STEAM-focused online learning platform for children
 - **Creator**, [Shoily](http://shoily.com), an award-winning Bangla blog platform · [Somoyerkotha](http://somoyerkotha.shoily.com/) · [ArtInApps](http://artinapps.shoily.com/)
@@ -292,6 +309,7 @@ More awards, including art awards from Bangladesh National Museum, Bangladesh Sh
 - **Certified Reviewer**, Springer Nature Group (Nature portfolio), since 2024
 - **Senior Reviewer**, *Microelectronic Engineering*, Elsevier, since 2020
 - **Member**, IEEE and American Vacuum Society (AVS), since 2015
+- **Founder Member**, SUST Alumni Association, Canada, since 2009
 - Early contributor to *Byanno*, one of Bangladesh's Bangla-language software platforms
 - **Community service** in Bangladesh, helping students and families in need: [details](https://ripondey.ca/?cat=20)
 
@@ -301,7 +319,12 @@ I have a fine arts background, exhibit my paintings, and run a photography studi
 
 - 🖼️ [Artist profile on Gallea](https://www.gallea.ca/en/artists/ripon-dey) · [Artwork shop](https://ripondey.ca/?page_id=573) · [Fine arts](https://ripondey.ca/?page_id=659) · [Photography studio](https://ripondey.ca/?page_id=1179)
 - 🏛️ Exhibited in *ART WITHOUT RESERVATIONS*, a group show of 40+ Canadian and international artists at The Papermill art gallery, Toronto (2013), and in the ACT Art Centre's juried group exhibition *Daydreaming* (2026)
-- 🏸 Badminton, travel, and blogging
+
+### 🎯 Hobbies & Interests
+
+- 📷 Photography
+- 🏸 Badminton
+- 🎨 Painting
 
 ---
 
@@ -313,6 +336,12 @@ I am happy to hear from you about research collaboration, process-development qu
 - 🔗 LinkedIn: [ripon-kumar-dey-phd](https://www.linkedin.com/in/ripon-kumar-dey-phd-6b0960b/)
 - 📧 Email: ripon4t@gmail.com
 - 🐦 X / Twitter: [@ripon4t](http://twitter.com/ripon4t) · 📘 [Facebook](https://www.facebook.com/ripon.dey)
+
+---
+
+## 📄 Curriculum Vitae
+
+📥 **[Download my current CV (PDF)](CV_Ripon_Kumar_Dey.pdf)**
 
 ---
 
