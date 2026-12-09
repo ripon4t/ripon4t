@@ -178,7 +178,7 @@ Full, always-current list: [ripondey.ca/publications](https://ripondey.ca/?page_
 2. M. Samaana, H. Ekinci, **R. K. Dey**, X. Zhu, D. Pushin, B. Cui, *Fabrication of high aspect ratio atomic force microscope probes using focused ion beam milled etch mask*, **Microelectronic Engineering** 267–268, 111909 (2023)
 3. **R. K. Dey**, H. Ekinci, B. Cui, *Effects of mask material conductivity on lateral undercut etching in silicon nano-pillar fabrication*, **J. Vac. Sci. Technol. B** (2019)
 4. H. Ekinci, **R. K. Dey**, B. Cui, *Two-step potassium hydroxide etching to enhance aspect ratio in trench fabrication*, **J. Vac. Sci. Technol. B** 37, 062001 (2019)
-5. Y. Liu, M. Soltani, **R. K. Dey**, B. Cui, R. Lee, H. Podmore, *Moth-eye antireflection nano-structure on glass for CubeSats*, **J. Vac. Sci. Technol. B** 36, 06JG01 (2018), *Featured Article*
+5. Y. Liu, M. Soltani, **R. K. Dey**, B. Cui, R. Lee, H. Podmore, [*Moth-eye antireflection nano-structure on glass for CubeSats*](https://doi.org/10.1116/1.5050986), **J. Vac. Sci. Technol. B** 36, 06JG01 (2018), *Featured Article*
 6. M. Rezeq, A. Ali, S. P. Patole, K. Eledlebi, **R. K. Dey**, B. Cui, *The dependence of Schottky junction (I-V) characteristics on the metal probe size in nano metal-semiconductor contacts*, **AIP Advances** 8(5), 055122 (2018)
 7. **R. K. Dey**, J. Shen, B. Cui, [*Oxidation sharpening of silicon tips in the atmospheric environment*](https://doi.org/10.1116/1.4998561), **J. Vac. Sci. Technol. B** 35(6), 06GC01 (2017)
 8. F. Aydinoglu, F. Saffih, **R. K. Dey**, B. Cui, [*Chromium oxide as a hard mask material better than metallic chromium*](https://doi.org/10.1116/1.4998480), **J. Vac. Sci. Technol. B** 35(6), 06GB01 (2017)
@@ -189,14 +189,14 @@ Full, always-current list: [ripondey.ca/publications](https://ripondey.ca/?page_
 13. M. Rezeq, K. Eledlebi, M. Ismail, **R. K. Dey**, B. Cui, *Theoretical and experimental investigations of nano-Schottky contacts*, **Journal of Applied Physics** 120, 044302 (2016)
 14. S. Zheng, **R. K. Dey**, F. Aydinoglu, B. Cui, *Mixture of ZEP and PMMA with varying ratios for tunable sensitivity as a liftoff resist with controllable undercut*, **J. Vac. Sci. Technol. B** 34, 06K603 (2016)
 15. N. V. Francesco, **R. K. Dey**, R. Caputo, B. Cui, *Enhanced adhesion of electron beam resist by grafted monolayer poly(methylmethacrylate-co-methacrylic acid) brush*, **J. Vac. Sci. Technol. B** 33, 06FD06 (2015)
-16. **R. K. Dey**, B. Cui, *Electron beam lithography with feedback using in situ self-developed resist*, **Nanoscale Research Letters** 9(1), 184 (2014)
-17. **R. K. Dey**, B. Cui, *Lift-off with solvent for negative resist using low energy electron beam exposure*, **J. Vac. Sci. Technol. B** 32(6), 06F507 (2014)
-18. **R. K. Dey**, R. Mansour, B. Cui, *Effect of molecular weight distribution on e-beam exposure properties of polystyrene*, **Nanotechnology** 24, 245302 (2013)
-19. **R. K. Dey**, B. Cui, *Stitching error reduction in electron beam lithography with in-situ feedback using self-developing resist*, **J. Vac. Sci. Technol. B** 31, 06F409 (2013)
+16. **R. K. Dey**, B. Cui, [*Electron beam lithography with feedback using in situ self-developed resist*](https://ece.uwaterloo.ca/~bcui/Publication/2014%20Nitrocellulose%20optimization%20NRL.pdf), **Nanoscale Research Letters** 9(1), 184 (2014)
+17. **R. K. Dey**, B. Cui, [*Lift-off with solvent for negative resist using low energy electron beam exposure*](https://ece.uwaterloo.ca/~bcui/Publication/2014%20Liftoff%20PS%20JVST%20B.pdf), **J. Vac. Sci. Technol. B** 32(6), 06F507 (2014)
+18. **R. K. Dey**, R. Mansour, B. Cui, [*Effect of molecular weight distribution on e-beam exposure properties of polystyrene*](https://ece.uwaterloo.ca/~bcui/Publication/2013%20Effect%20of%20PDI%20on%20PS%20Nanotechnology.pdf), **Nanotechnology** 24, 245302 (2013)
+19. **R. K. Dey**, B. Cui, [*Stitching error reduction in electron beam lithography with in-situ feedback using self-developing resist*](https://ece.uwaterloo.ca/~bcui/Publication/2013%20Nitrocellulose%20stitching%20JVST%20B.pdf), **J. Vac. Sci. Technol. B** 31, 06F409 (2013)
 20. F. Z. Zhao, **R. K. Dey**, H.-Y. Nie, W. M. Lau, *Increased crystallinity of octadecylphosphonic acid Langmuir-Blodgett films with an increasing number of layers*, **Thin Solid Films** 537, 242–246 (2013)
 21. **R. K. Dey**, *Modification of mechanical strength of octadecylphosphonic acid on mica by hydrogen bombardment*, **Physical Review Research International** 3(4), 330–347 (2013)
 22. **R. K. Dey**, *Enhancement of structural strength of octadecylphosphonic acid film on aluminum by ion bombardment*, **Physical Review Research International** 4(1), 109–120 (2013)
-23. C. Con, **R. K. Dey**, M. Ferguson, J. Zhang, R. Mansour, M. Yavuz, B. Cui, *High molecular weight polystyrene as very sensitive electron beam resist*, **Microelectronic Engineering** 98, 254–257 (2012)
+23. C. Con, **R. K. Dey**, M. Ferguson, J. Zhang, R. Mansour, M. Yavuz, B. Cui, [*High molecular weight polystyrene as very sensitive electron beam resist*](https://ece.uwaterloo.ca/~bcui/Publication/2012%20High%20Mw%20PS%20MEE.pdf), **Microelectronic Engineering** 98, 254–257 (2012)
 24. **R. K. Dey**, A. M. H. Chowdhury, N. Chawdhury, A. P. Monkman, *Report on optical absorption, steady-state emission and time-resolved emission spectroscopy of carbazole-based conjugated polymers*, **J. Sci. Res.** 3(1), 13–24 (2011)
 25. **R. K. Dey**, M. A. Saklayen, *Radiation pressure force on non-spherical (disk-type) dust particle for equivalent radii from 0.01 mm to 1.0 mm of water ice in comparison with magnetite and silicate using the discrete dipole approximation (DDA) method*, **J. Appl. Sci. Res.** 4(11), 1344–1351 (2008)
 
@@ -224,7 +224,7 @@ Full, always-current list: [ripondey.ca/publications](https://ripondey.ca/?page_
 8. **R. K. Dey**, B. Cui, *Electron beam optimization using self-developing resist for large write-field electron beam lithography*, EIPBN 2013, Nashville, TN, USA (May 2013)
 9. **R. K. Dey**, B. Cui, *Stitching error reduction in electron beam lithography with in-situ feedback using self-developing resist*, EIPBN 2013, Nashville, TN, USA (May 2013)
 10. S. Alqarni, **R. K. Dey**, B. Cui, *High aspect ratio out of plane electron beam lithography using evaporated PS on KOH etched Si walls*, EIPBN 2013, Nashville, TN, USA (May 2013)
-11. **R. K. Dey**, R. Mansour, B. Cui, *Effect of molecular weight distribution on e-beam resist polystyrene*, EIPBN 2012, Waikoloa, Hawaii, USA (May 2012)
+11. **R. K. Dey**, R. Mansour, B. Cui, [*Effect of molecular weight distribution on e-beam resist polystyrene*](https://eipbn.org/abstracts/2012/papers/03C-02.pdf), EIPBN 2012, Waikoloa, Hawaii, USA (May 2012)
 12. **R. K. Dey**, R. Mansour, B. Cui, *Effect of polydispersity on e-beam exposure properties of polystyrene*, 3rd Annual NanoOntario Conference, Waterloo, ON (Oct 2012)
 13. **R. K. Dey**, H.-Y. Nie, W. M. Lau, *Enhancement of mechanical strength of OPA Langmuir-Blodgett film on aluminum by hydrogen bombardment*, [NANOSMAT 2011](http://www.nanosmat-conference.com/), Krakow, Poland (Oct 2011)
 14. **R. K. Dey**, H.-Y. Nie, W. M. Lau, *Octadecylphosphonic acid Langmuir-Blodgett films and their modification by hyperthermal hydrogen projectile*, [TechConnect World (Nanotech 2011)](http://www.techconnectworld.com/), Boston, USA (May 2011)
@@ -312,6 +312,27 @@ More awards, including art awards from Bangladesh National Museum, Bangladesh Sh
 - **Founder Member**, SUST Alumni Association, Canada, since 2009
 - Early contributor to *Byanno*, one of Bangladesh's Bangla-language software platforms
 - **Community service** in Bangladesh, helping students and families in need: [details](https://ripondey.ca/?cat=20)
+
+### 🧑‍🏫 Volunteer Instructor, Shoily School (non-profit)
+
+I teach science, technology, and art to children and teens at [Shoily School](https://shoilyschool.com/), the AI- and STEAM-focused online learning platform of the Shoily Foundation. My [instructor profile](https://shoilyschool.com/instructor/ripon/) lists 14 courses and 1,200+ enrolled students.
+
+| Course | Audience | Topics |
+|---|---|---|
+| [FREE Art Camp](https://shoilyschool.com/courses/free-art-camp-ages-7-14/) | Ages 7–14 | Drawing, painting, and creative expression |
+| [AI for Teens: Future-Proof Skills for the Age of Artificial Intelligence](https://shoilyschool.com/courses/ai-for-teens-future-proof-skills-for-the-age-of-artificial-intelligence/) | Teens | Working with AI tools and AI literacy |
+| [AI Literacy Course for Teachers](https://shoilyschool.com/courses/ai-literacy-course-for-teachers/) | Teachers | Using AI to enhance instruction and reduce administrative workload |
+| [AI Workshop for School-Age Kids](https://shoilyschool.com/courses/ai-workshop-for-school-age-kids/) (listed with Rajib Dhar) | School-age kids | AI tools for learning |
+| [Beginner Python Program Learning](https://shoilyschool.com/courses/beginner-python-program-learning/) | Ages 10–16 | 12-week beginner Python programming |
+| [Coding through 3D Game Development with Roblox™](https://shoilyschool.com/courses/3rd-to-5th-coding-through-3d-game-development-with-roblox/) | Grades 3–5 (ages 8+) | Lua programming and 3D game design |
+| [Build Robots With Tinkercad & Arduino](https://shoilyschool.com/courses/grade-3-5-build-robots-with-tinkercad-arduino-summer-camp-ages-8-12/) | Ages 8–12 (Grades 3–5) | Robotics, coding, and 3D printing |
+| [STEM & Robotics With Micro:Bit](https://shoilyschool.com/courses/grade-3-6-stem-robotics-with-microbit-build-awesome-projects-weekly/) | Grades 3–6 | Weekly robotics and coding projects |
+| [Robotic Engineering for Young Innovators](https://shoilyschool.com/courses/robotic-engineering-for-young-innovators/) | Young learners | Model building, Scratch programming, motors, gears, and sensors |
+| [3D Printing Technology and Design](https://shoilyschool.com/courses/3d-printing-technology-and-design/) | Students | 3D printing technology and good design principles |
+| [1:1 Physics Tutoring](https://shoilyschool.com/courses/%f0%9f%94%ac-shoily-school-physics-tutoring-11-online-or-in-person/) | K–12 | Personalized physics tutoring, online or in person |
+| [1:1 Chemistry Tutoring](https://shoilyschool.com/courses/shoily-school-11-chemistry-tutoring/) | K–12 | Personalized chemistry tutoring |
+| [1:1 Biology Tutoring](https://shoilyschool.com/courses/shoily-school-11-biology-tutoring/) | K–12 | Personalized biology tutoring |
+| [1:1 Math Tutoring](https://shoilyschool.com/courses/math-tutoring-program-11-online-or-face-to-face/) | K–12 | Personalized math tutoring, online or face-to-face |
 
 ## 🎨 Beyond the Lab
 
