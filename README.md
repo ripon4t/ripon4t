@@ -23,7 +23,7 @@ Before Deepera, I led nanofabrication teams at **Authentix** and **Metamaterial 
 
 I pioneered the fabrication of high-aspect-ratio tips for nanodevices and developed a novel process for electron beam lithography on irregular, non-planar surfaces (published in *Nanotechnology*). My other research covers diffractive and plasmonic nanostructures, nanosensors for biomedical applications, and reflective/monochromatic display technologies. At Metamaterial, the nanofabrication team I led received organizational recognition for innovation and technical excellence.
 
-Outside the lab, I am the founder of the **[Shoily Foundation](http://shoilyfoundation.org/)**, a nonprofit transforming science education through innovation and accessibility. I also write science and literature books, paint, and take photographs.
+Outside the lab, I am the founding member of the **[Shoily Foundation](http://shoilyfoundation.org/)**, a nonprofit transforming science education through innovation and accessibility. I also write science and literature books, paint, and take photographs.
 
 - 🔭 **Now:** AI-driven quantum photonics at Deepera; photonic integrated circuit (PIC) simulation projects with Ansys Lumerical and Python
 - 🧪 **Research interests:** nanofabrication, plasma etch, NEMS/MEMS, metalenses, photonic devices, nanosensors, biosensors
@@ -48,12 +48,11 @@ Outside the lab, I am the founder of the **[Shoily Foundation](http://shoilyfoun
 | Role | Organization | Period |
 |---|---|---|
 | **Principal Scientist** | [Deepera Inc.](https://deepera.ai), Greater Vancouver, BC | Oct 2025 – Present |
-| **Manager and Principal Nanofab Scientist**, Nanofab Dept, Photonic Innovation | Authentix Inc., Greater Vancouver, BC | Jul 2024 – Jun 2025 |
-| **Manager and Senior Nanofab Researcher**, Nanofab Dept, R&D | Metamaterial Inc., Greater Vancouver, BC | Feb 2022 – Jun 2024 |
-| **Senior Scientist**, Nanofab Dept, R&D | Nanotech Security Corp., Greater Vancouver, BC | Jun 2020 – Jan 2022 |
-| **R&D Scientist** | Waterloo Institute for Nanotechnology (WIN), University of Waterloo | Jun 2019 – Jun 2020 |
-| **NSERC Research Fellow and Process Engineer** | Nanodevice Solutions, Toronto, ON | Apr 2018 – Jun 2020 |
-| **Mitacs Research Fellow** | Nanotechnology Engineering, Dept. of ECE, University of Waterloo | Jan 2016 – Apr 2018 |
+| **Senior Nanofab Engineer**, Nanofab Dept, Photonic Innovation | Authentix Inc., Greater Vancouver, BC | Jul 2024 – May 2025 |
+| **Manager and Senior Scientist**, Nanofab Dept, R&D | Metamaterial Inc., Greater Vancouver, BC | July 2022 – May 2024 |
+| **Nanofab Scientist**, Nanofab Dept, R&D | Nanotech Security Corp., Greater Vancouver, BC | Jun 2020 – Jun 2022 |
+| **R&D Engineer** | Waterloo Institute for Nanotechnology (WIN), University of Waterloo | May 2018 – Jul 2020 |
+| **Mitacs Research Fellow** | Nanotechnology Engineering, Dept. of ECE, University of Waterloo | Oct 2015 – Apr 2018 |
 | **Process Engineer Intern** | NERv Technology Inc., Waterloo, ON | May 2016 – Sep 2016 |
 | **Senior Web Programmer** | The RS Software, Dhaka, Bangladesh | Jan 2007 – Aug 2008 |
 
