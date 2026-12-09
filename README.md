@@ -8,7 +8,6 @@
 <p align="center">
   <a href="https://ripondey.ca/"><img src="https://img.shields.io/badge/Website-ripondey.ca-1f6feb?style=for-the-badge" alt="Website"></a>
   <a href="https://www.linkedin.com/in/ripon-kumar-dey-phd-6b0960b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://deepera.ai"><img src="https://img.shields.io/badge/Deepera-deepera.ai-6f42c1?style=for-the-badge" alt="Deepera"></a>
   <a href="http://twitter.com/ripon4t"><img src="https://img.shields.io/badge/X%20%2F%20Twitter-@ripon4t-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter"></a>
   <a href="https://www.facebook.com/ripon.dey"><img src="https://img.shields.io/badge/Facebook-ripon.dey-1877f2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
 </p>
