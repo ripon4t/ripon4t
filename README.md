@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Semiconductor · Quantum Photonics · Nanofabrication · AI · Deep Tech R&D</b><br>
-  Greater Vancouver, BC, Canada
+  Greater Vancouver, BC, Canada; Email: ripon4t@gmail.com
 </p>
 
 <p align="center">
